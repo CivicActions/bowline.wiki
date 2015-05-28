@@ -32,7 +32,9 @@ Resets ownership of all files under the web container's document root to www-dat
 
 **hoist**
 
-@TODO: Create wiki page explaining Riggings, link here
+_Usage: hoist [rigging]_
+
+Hoist a rigging! See [[Riggings]] for more information.
 
 **import**
 
